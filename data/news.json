@@ -1,8 +1,99 @@
 {
-  "updated_at": "2026-11-29 11:42",
-  "total": 4113,
-  "new_today": 10,
+  "updated_at": "2026-11-30 11:59",
+  "total": 4126,
+  "new_today": 13,
   "items": [
+    {
+      "title": "서울시 공무원들이 설계하는 '10년 뒤 서울'… 오세훈 시장  '창의행정 2.0' 추진",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471307",
+      "dept": "창의규제담당관",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "가파른 경사로, 좁은 골목길도 쉬어갈 수 있게… 서울시, '5분 보행쉼터' 10곳 조성한다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471257",
+      "dept": "도시계획과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울시, 그리스 참전용사 후손과 실시간 화상 만남… 70여 년 인연 잇는다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471256",
+      "dept": "광화문광장사업과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울시, 상수도관 누수탐사 사각지대 해소할 신기술 찾는다… 내달 11일까지",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471255",
+      "dept": "재난안전정책과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "전통 다식부터 미래 먹거리 기술까지…DDP에서 만나는 서울 미식의 미래",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471254",
+      "dept": "식품정책과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울시, 제75회 서울특별시 문화상 시상식…문화예술로 서울 빛낸 공로자 선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471253",
+      "dept": "문화정책과",
+      "category": "문화",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울시복지재단, 『알기 쉬운 주거 복지 법률 안내서』 발간",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471252",
+      "dept": "서울시복지재단",
+      "category": "복지",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울시, 용산·DDP·마곡 글로벌 투자유치 박차…국내외 투자자 300여 명 한자리에",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471251",
+      "dept": "금융투자과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "축구 다음은 배구! 서울시·GS칼텍스 서울Kixx 프로배구단, 다자녀 가족 100가구 초청",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471249",
+      "dept": "체육정책과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울시 1인가구의 일상 변화, 159편의 이야기로",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471248",
+      "dept": "1인가구지원과",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "“오늘의 손님은 당신입니다”딜쿠샤 개관 5주년 기념전시《딜쿠샤 앳 홈》개최",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471247",
+      "dept": "서울역사박물관",
+      "category": "문화",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "“첫눈 앞에선 누구나 설레는 아이처럼” 서울시, 겨울 정취 담은 서울꿈새김판 새단장",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471246",
+      "dept": "홍보담당관",
+      "category": "행정",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "서울동물원, 제3호 거점동물원 선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471296",
+      "dept": "서울대공원",
+      "category": "행정",
+      "date": "2026-11-29"
+    },
     {
       "title": "서울광장 스케이트장 금·토요일 자정 넘어까지 즐긴다… 12월 18일 개장",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/471245",
