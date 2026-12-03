@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-11-26 15:57",
+  "updated_at": "2026-12-04 08:52",
   "total_editions": 20,
-  "new_today": 2,
+  "new_today": 1,
   "editions": [
+    {
+      "id": "27730",
+      "no": "3138",
+      "date": "2026.12.03",
+      "items": [],
+      "mainCount": 0,
+      "adminCount": 0
+    },
     {
       "id": "27710",
       "no": "3138",
@@ -151,14 +159,6 @@
       "id": "27350",
       "no": "3138",
       "date": "2026.09.10",
-      "items": [],
-      "mainCount": 0,
-      "adminCount": 0
-    },
-    {
-      "id": "27330",
-      "no": "3138",
-      "date": "2026.09.03",
       "items": [],
       "mainCount": 0,
       "adminCount": 0
