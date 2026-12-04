@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-04 06:13",
-  "total": 4169,
-  "new_today": 13,
+  "updated_at": "2026-12-04 19:50",
+  "total": 4179,
+  "new_today": 10,
   "items": [
+    {
+      "title": "서울시. 고양신사선 등 3개 사업 제5차 국가철도망 반영… 서북·서남권 숙원사업 결실",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471634",
+      "dept": "교통정책과",
+      "category": "교통",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "오세훈 시장, 아시아 5개 도시 순방… 시민 삶의 질·도시경쟁력 높일 정책 현장 살핀다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471610",
+      "dept": "도시외교담당관",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "서울시·서울연구원, 소가구 시대 미래 정책 방향 논의",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471609",
+      "dept": "조직담당관",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "서울시, 휴식부터 전문상담까지…소방공무원 마음 회복공간 마련",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471608",
+      "dept": "소방재난본부",
+      "category": "안전",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "서울시, 음악으로 아리수 알린다…청년 뮤지션과 만든 앨범 '물들어봐' 공개",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471607",
+      "dept": "서울아리수본부",
+      "category": "복지",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "(엠바고10시)제12차 도시건축공동위원회 수권분과위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471606",
+      "dept": "도시관리과",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "(엠바고10시)제24차 정비사업 통합심의위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471605",
+      "dept": "주거정비과",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "한강엔 야외 사우나, DDP선 300명 겨울잠 대결…서울윈터페스티벌 이색 체험",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471604",
+      "dept": "문화정책과",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "여의도 밝히는 '서울달'… 내 방에 띄울 굿즈로 대변신",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471603",
+      "dept": "서울디자인재단",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "서울시설공단, 한양대와 '눈 치우는 AI 제설로봇' 공동개발 착수",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471602",
+      "dept": "서울시설공단",
+      "category": "행정",
+      "date": "2026-12-04"
+    },
     {
       "title": "서울 특사경 수사력 도약의 장… 서울시 최초“특사경 역량강화의 날” 개최",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/471584",
