@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-05 12:10",
-  "total": 4179,
-  "new_today": 0,
+  "updated_at": "2026-12-06 11:50",
+  "total": 4189,
+  "new_today": 10,
   "items": [
+    {
+      "title": "오세훈 시장, 순방 첫 일정 선전서 미래교통·로봇 기술 서울 적용점 모색",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471684",
+      "dept": "미래첨단교통과",
+      "category": "교통",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "서울시, ‘아리땁다 아리수’ 캠페인 첫해부터 최우수상 수상",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471683",
+      "dept": "서울아리수본부",
+      "category": "행정",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "경력 살리고 오래 일하도록…서울시, ‘시니어 동행기업’ 30곳 첫 인증",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471682",
+      "dept": "고령사회대응과",
+      "category": "행정",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "2026년 가장 큰 행복을 안겨준 서울의 정책은. 「2026 서울시 10대 뉴스」온라인 투표 12.7.부터 시작",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471681",
+      "dept": "홍보담당관",
+      "category": "행정",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "서울시, 고립·은둔 청년에게 세상을 잇습니다.…안부살핌소포’발송",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471680",
+      "dept": "청년사업담당관",
+      "category": "복지",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "서울 건설 발전 이끈 13인,‘서울특별시 건설상’시상",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471679",
+      "dept": "기술심사담당관",
+      "category": "행정",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "서울시, 2026 중장년 가치동행일자리 성과공유회 개최…올해 6천 개 일자리 성과 나눈다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471678",
+      "dept": "중장년지원과",
+      "category": "경제",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "기술을 매출로… 서울시, '서울그린바이오허브' 입주기업 12개사 모집",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471677",
+      "dept": "농수산유통과",
+      "category": "행정",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "서울연구원,‘시민 일상 속, 녹지를 잇고 삶을 연결하다’정책포럼 개최",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471666",
+      "dept": "서울연구원",
+      "category": "환경",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "서울역사박물관 소장 조선 초기 고문서 2건, 서울시 유형문화유산 지정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471662",
+      "dept": "서울역사박물관",
+      "category": "문화",
+      "date": "2026-12-06"
+    },
     {
       "title": "서울시. 고양신사선 등 3개 사업 제5차 국가철도망 반영… 서북·서남권 숙원사업 결실",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/471634",
