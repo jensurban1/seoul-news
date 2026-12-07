@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-06 11:50",
-  "total": 4189,
-  "new_today": 10,
+  "updated_at": "2026-12-07 11:55",
+  "total": 4201,
+  "new_today": 12,
   "items": [
+    {
+      "title": "영등포 쪽방 주민 새 보금자리 갈때까지 안전하게…市전기 인덕션 120대 교체",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471717",
+      "dept": "자활지원과",
+      "category": "안전",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "지하안전 위험 미리 찾는다… 서울시, 국내외 전문가와 지하안전 해법 모색",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471715",
+      "dept": "지하안전과",
+      "category": "안전",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "일회용 물티슈 안전 비상…  서울시, 세균수 기준치 3,280배 초과 제품 적발",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471714",
+      "dept": "안전수사과",
+      "category": "안전",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "서울시 정책 궁금할 땐 'AI 서울시 백과'에 물어보세요… 답변부터 출처까지 한눈에",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471713",
+      "dept": "서울도서관",
+      "category": "행정",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "서울시, 지방노동감독 착수…1호 감독 분야는 '경비노동자 근로조건'",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471712",
+      "dept": "노동정책과",
+      "category": "행정",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "서울시, “이산가족, 우리 가족이자 이웃입니다” 웹툰 전시",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471711",
+      "dept": "대외협력과",
+      "category": "문화",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "퇴근 후 동네 골목에서 즐기는 저녁… 서울 달빛야장 2028년까지 25곳으로 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471709",
+      "dept": "상권활성화과",
+      "category": "행정",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "서울시. 청년부상제대군인 지원체계 발전방안 국회서 논의",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471691",
+      "dept": "서울시복지재단",
+      "category": "복지",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "정원문화힐링센터 검색부터 예약까지 서울의공원 누리집에서 한번에!",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471688",
+      "dept": "공원여가사업과",
+      "category": "문화",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "서울신용보증재단-신한은행, 청년 외식업 창업가 육성에 힘 모은다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471687",
+      "dept": "서울신용보증재단",
+      "category": "복지",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "비상벨 소리 놓치지 않은 소방관 2명…차량 화재 초기 진화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471686",
+      "dept": "소방재난본부",
+      "category": "안전",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "박물관 건축의 가치를 일상으로... 서울역사박물관, 신규 문화상품 3종 출시",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471685",
+      "dept": "서울역사박물관",
+      "category": "문화",
+      "date": "2026-12-07"
+    },
     {
       "title": "오세훈 시장, 순방 첫 일정 선전서 미래교통·로봇 기술 서울 적용점 모색",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/471684",
