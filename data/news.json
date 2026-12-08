@@ -1,8 +1,148 @@
 {
-  "updated_at": "2026-12-07 11:55",
-  "total": 4201,
-  "new_today": 12,
+  "updated_at": "2026-12-08 16:19",
+  "total": 4221,
+  "new_today": 20,
   "items": [
+    {
+      "title": "(대변인 입장문) 서울시의 한강버스 관련 진상규명 노력을 외면하고 사실관계를 왜곡한 권익위의 결정에 강력한 유감을 표합니다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471816",
+      "dept": "언론담당관",
+      "category": "교통",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울·상하이, 디지털경제·금융·과학기술 협력 확대… 서울 기업 중국 진출 지원",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471814",
+      "dept": "도시외교담당관",
+      "category": "경제",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "(엠바고14시) 서울시민의 목소리, 도시와 건축에 담는다… 제6회 서울도시건축비엔날레 비전 공개",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471790",
+      "dept": "미래공간담당관",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "(엠바고15시) 일상 속 불편, 시민 아이디어로 푼다…규제혁신 공모전 시상식·성과토론회 개최",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471789",
+      "dept": "창의규제담당관",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시, 노후불량 하수관로 정비 국비 415억 원 확보…위험구간 정비 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471788",
+      "dept": "물재생계획과",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시 '잠들지 않는 도시' 뉴욕에 도전장…타임스퀘어에 '서울의 밤' 띄운다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471787",
+      "dept": "서울브랜드담당관",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시, 한파 대비 '배달라이더 편의점 쉼터' 3천 곳 운영",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471786",
+      "dept": "노동정책과",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "“이번 겨울방학 뭐 하지?”…서울 청소년시설에 즐길 거리 ‘풍성’",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471785",
+      "dept": "청소년정책과",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "시민이 그린 별주부전부터 고교생의 산수화까지 DDP가 캔버스로",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471784",
+      "dept": "서울디자인재단",
+      "category": "교통",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "로봇으로 살아나는 안데르센의 상상력…서울서 만나는 특별한 동화 세계",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471783",
+      "dept": "서울시립과학관",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "덕수궁~명동 잇는 보행길 넒어졌다… 서울시, 소공로 일대 보행환경 개선 완료",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471782",
+      "dept": "생활교통안전과",
+      "category": "환경",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "\"빗물 새던 집이 새집처럼\"… 서울시, 민관협력 '주거안심동행' 5년간 240가구 집수리",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471781",
+      "dept": "주거복지과",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "(엠바고10시)폭설·도로 결빙에 행정 경계 없다… 서울시, 광역 제설 협력방안 모색",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471780",
+      "dept": "재난안전정책과",
+      "category": "교통",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시, 지역사랑상품권 디지털 혁신 이끈다…지자체 최초 예금토큰 도입 추진",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471779",
+      "dept": "소상공인정책과",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시-KISA-국토안전관리원, 건설안전 특화 지능형 CCTV 성능 높인다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471778",
+      "dept": "건설혁신담당관",
+      "category": "안전",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시, 이디야커피·전국카페사장협동조합과 손잡고 커피박 재활용 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471777",
+      "dept": "자원순환과",
+      "category": "행정",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울도서관, 수험생 응원 북콘서트…수능 필적확인 시 <비상> 강원석 시인 초청",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471776",
+      "dept": "서울도서관",
+      "category": "문화",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "서울시복지재단, 2026년 서울시 지역자율형 사회서비스투자사업 성과공유회 성료",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471775",
+      "dept": "서울시복지재단",
+      "category": "복지",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "(엠바고13시) 오세훈 시장, 상하이 대한민국 임시정부 청사 찾아… 독립선열 헌신 기려",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471716",
+      "dept": "도시외교담당관",
+      "category": "행정",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "(엠바고15시) 서울시가 키운 핀테크 기업, 정책 자문 참여…AI·디지털 금융 시대 성장전략 모색",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471710",
+      "dept": "금융투자과",
+      "category": "행정",
+      "date": "2026-12-07"
+    },
     {
       "title": "영등포 쪽방 주민 새 보금자리 갈때까지 안전하게…市전기 인덕션 120대 교체",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/471717",
