@@ -1,8 +1,113 @@
 {
-  "updated_at": "2026-12-08 16:19",
-  "total": 4221,
-  "new_today": 20,
+  "updated_at": "2026-12-09 15:14",
+  "total": 4236,
+  "new_today": 15,
   "items": [
+    {
+      "title": "서울시, 철도노조파업(12.10) 대비 비상수송대책 시행",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471879",
+      "dept": "교통정책과",
+      "category": "교통",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시, 연말 심야 교통편 늘린다… 택시 1천 대 추가 공급·주요지점 버스 막차 새벽 1시까지",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471854",
+      "dept": "택시정책과",
+      "category": "교통",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "북악산 자락 노후주거지, 경관 살리고 규제풀어 재개발 활로 열다 서울시, 정릉동 898-16 일대 신속통합기획 확정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471853",
+      "dept": "신속통합기획과",
+      "category": "행정",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "오세훈 시장·오은영 박사, 고립·은둔청년과 가족의 회복을 위한 공감토크",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471851",
+      "dept": "청년사업담당관",
+      "category": "복지",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "겨울축제·명소·심야이동까지, 24시간 활력경제 한눈에 서울시, 「오늘밤 서울은?」캠페인 오픈",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471850",
+      "dept": "콘텐츠담당관",
+      "category": "문화",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "세계인권선언일 맞아… 서울시, 시민 인권보호 우수사례 발굴·표창 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471849",
+      "dept": "시민감사옴부즈만위원회",
+      "category": "행정",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시, 어린이 통학로에‘스마트폴’26기 추가 설치 …안전한 등하굣길 만든다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471848",
+      "dept": "정보통신과",
+      "category": "안전",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시, 규제 완화로 역세권 주택공급 확대… 시흥·온수역 2,247세대 추진",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471847",
+      "dept": "건축기획과",
+      "category": "주택",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시, 한강·지천 수변문화공간 넓힌다… 문화시설 야간 개방도 확대 검토",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471846",
+      "dept": "디자인정책담당관",
+      "category": "문화",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시 라이브서울,‘제4회 한국공공브랜드대상’공공부문 종합대상 수상",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471845",
+      "dept": "콘텐츠담당관",
+      "category": "행정",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "2027년 겨울 시정 현장서 직무 경험 쌓는다… ‘서울시 청년 시정 서포터즈’12월 10일부터 모집",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471844",
+      "dept": "청년정책담당관",
+      "category": "복지",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시, 공시지가 조사부터 검증까지… 베트남에 운영 노하우 공유",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471843",
+      "dept": "토지관리과",
+      "category": "행정",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "市 시민감사옴부즈만위원회, 홍콩 옴부즈만과 업무협약 체결…국제협력 강화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471842",
+      "dept": "시민감사옴부즈만위원회",
+      "category": "행정",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "AI 활용을 넘어 직접 개발까지! 115명이 두 달 만에 완성한 나만의 AI",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471841",
+      "dept": "서울시 여성가족재단",
+      "category": "행정",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "서울시 사회복지, 혼자 고민하는 복지에서 함께 해결하는 복지로",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/471840",
+      "dept": "서울시복지재단",
+      "category": "복지",
+      "date": "2026-12-09"
+    },
     {
       "title": "(대변인 입장문) 서울시의 한강버스 관련 진상규명 노력을 외면하고 사실관계를 왜곡한 권익위의 결정에 강력한 유감을 표합니다",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/471816",
