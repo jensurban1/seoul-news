@@ -1,8 +1,134 @@
 {
-  "updated_at": "2026-12-13 18:19",
-  "total": 4274,
-  "new_today": 8,
+  "updated_at": "2026-12-14 18:43",
+  "total": 4292,
+  "new_today": 18,
   "items": [
+    {
+      "title": "주거 침입 시도한 스토커, 가정폭력 가해자 현행범 체포…위기의 순간 빛난 '서울안심벨'",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472135",
+      "dept": "양성평등담당관",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울, 도시경쟁력 글로벌 Top 5 달성",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472129",
+      "dept": "도시경쟁력담당관",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장, 14일(월) 서울시 안전관리위원회 주재… 겨울철 안전대책 점검",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472124",
+      "dept": "언론담당관",
+      "category": "안전",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "'용산은 국제업무 거점·서울역은 수도의 관문으로'… 오세훈 시장, 도쿄서 철도부지 개발 해법 모색",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472098",
+      "dept": "도시공간전략과",
+      "category": "교통",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "경의선숲길에서 한강까지, 일상을 잇는 주거단지…신수동 250 일대 신속통합기획 확정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472086",
+      "dept": "",
+      "category": "환경",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "눈 내리는 화이트 크리스마스, 빙판 위 새해맞이… 서울광장 스케이트장 18일 개장",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472085",
+      "dept": "체육정책과",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시, 대규모 투자사업 불필요한 비용 증가 막는다… 총사업비 관리제 도입",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472084",
+      "dept": "재정담당관",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "(엠바고14시) 서울시, 광화문을 미디어아트 명소로 만든다…5개 민간매체사 협력",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472083",
+      "dept": "도시경관담당관",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "'서울라면_짜장' 733만 봉 흥행 잇는다…서울시X풀무원 노포맛 살린 '서울칼국수' 출시",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472082",
+      "dept": "서울브랜드담당관",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "언덕길도 한결 편하게…서울시, 7단 기어 따릉이 300대 시범 운영",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472081",
+      "dept": "자전거PM과",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시, 노후 아파트 1,188곳 정전 위험 평가 … 고위험군 정밀안전진단 지원",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472080",
+      "dept": "녹색에너지과",
+      "category": "주택",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "탁구 치고 요리도 함께…서울시, 경로당을 ‘동네 열린 공간’으로",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472079",
+      "dept": "고령사회대응과",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시, 명일동 땅꺼짐 복구 구간 합동점검 결과 이상 징후 없어… 지반 상시 안전관리",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472078",
+      "dept": "도시기반시설본부",
+      "category": "안전",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시 인권위, 복지시설 이용자 인권보호 강화… '인권지킴이' 제도 개선 나선다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472077",
+      "dept": "시민감사옴부즈만위원회",
+      "category": "복지",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "전기안전 점검부터 화재예방·제설제까지…쪽방촌 겨울 재난 막는‘가가호호’안전망 가동",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472076",
+      "dept": "서울시자원봉사센터",
+      "category": "안전",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시복지재단,  돌봄 현장 ‘디지털 전환’ 1년의 성과와 과제 공유",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472075",
+      "dept": "서울시복지재단",
+      "category": "복지",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "서울시, 소방공무원 찾아가는 보상·보훈 상담…내년 의료 자문까지 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472074",
+      "dept": "소방재난본부",
+      "category": "안전",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "순찰 중 심정지 환자 응급조치까지… 서울 주민참여 순찰대. 한 해 성과 나눠",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472073",
+      "dept": "자치경찰위원회",
+      "category": "행정",
+      "date": "2026-12-14"
+    },
     {
       "title": "국내 최초 '운전석 비운 자율주행택시' 상암서 운행…무인 자율주행 시대 성큼",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472072",
