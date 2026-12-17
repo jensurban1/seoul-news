@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-16 18:38",
-  "total": 4308,
-  "new_today": 0,
+  "updated_at": "2026-12-17 10:57",
+  "total": 4318,
+  "new_today": 10,
   "items": [
+    {
+      "title": "서울시, 적극행정 경진대회 대통령상 수상, “지하차도 침수 전에 막고 진입 전에 알린다”",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472373",
+      "dept": "감사위원회",
+      "category": "행정",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "‘살다 보니 살 만하네’…쪽방서 해 드는 ‘해든집’으로, 그 후 1년",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472372",
+      "dept": "자활지원과",
+      "category": "행정",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "서울식물원, ‘2026 한국관광의 별’ 무장애 관광지 분야 수상",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472371",
+      "dept": "서울식물원",
+      "category": "복지",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "2026년 서울시 교통문화상 수상자 발표…교통문화 발전 확산",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472370",
+      "dept": "교통정책과",
+      "category": "교통",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "(엠바고10시)국내 최장의 개인 일기와 친필 초고를 한자리에… 서울역사박물관 《사대부본색 정원용》 개최",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472369",
+      "dept": "서울역사박물관",
+      "category": "문화",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "(엠바고10시)서울시립미술관. 송수련컬렉션 기증기획전《관조―추상》 개최",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472368",
+      "dept": "시립미술관",
+      "category": "행정",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "(엠바고10시)제18차 도시계획위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472366",
+      "dept": "도시계획과",
+      "category": "행정",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "오세훈 시장 16일(수) ‘제9회 첫겨울나눌래옷’ 행사 참여",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472302",
+      "dept": "언론담당관",
+      "category": "문화",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "세계인이 찾는 서울, 관광 현장의 주역을 만나다…16일 서울관광대상",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472294",
+      "dept": "관광정책과",
+      "category": "행정",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "인왕산 자락, 성곽과 어울리는 행촌동 210-2 일대 신속통합기획 확정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472293",
+      "dept": "신속통합기획과",
+      "category": "행정",
+      "date": "2026-12-16"
+    },
     {
       "title": "(엠바고14시) 서울시. 함께 나누며 외로움 없는 서울 만든다…2026 기부의 날 기념행사",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472204",
