@@ -1,8 +1,57 @@
 {
-  "updated_at": "2026-12-18 10:02",
-  "total": 4346,
-  "new_today": 28,
+  "updated_at": "2026-12-19 09:56",
+  "total": 4353,
+  "new_today": 7,
   "items": [
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장 18일(금) 서울광장 스케이트장 개장식 참석",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472516",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "시민 상담이 제도 개선으로...120다산콜재단, 올해 서울시 규제출폐안 41건 중 31.7_ 발굴",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472455",
+      "dept": "서울시120다산콜재단",
+      "category": "행정",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "멈춘 차량부터 도로 화재까지, 돌발상황 이제 AI가 지킨다! 서울시설공단, 올림픽대로 등 5곳에 _AI 돌발상황 감지시스템’도입",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472454",
+      "dept": "서울시설공단",
+      "category": "교통",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "서울시, 시민생활 불편 해결 앞장선 현장민원‘내 지역 지킴이’표창 수여",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472453",
+      "dept": "시민감사옴부즈만위원회",
+      "category": "행정",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "한성에서 다시 만나는 백제의 금동관모·금동신발…재개관 기념한 또 하나의 기획전",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472452",
+      "dept": "한성백제박물관",
+      "category": "행정",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "일도 육아도 포기하지 않는 일터… 서울AI재단, 가족친화인증 재인증 획득",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472451",
+      "dept": "서울AI재단",
+      "category": "복지",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "(엠바고10시30분)서울시 교육사다리 ‘서울런’ 강원 홍천까지 잇는다… 9번째 지방정부 협력",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472450",
+      "dept": "교육지원정책과",
+      "category": "행정",
+      "date": "2026-12-18"
+    },
     {
       "title": "서울 중장년의 경험, 지역의 새로운 가치로… 넥스트로컬 40+ 성과공유회 개최",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472449",
