@@ -1,8 +1,113 @@
 {
-  "updated_at": "2026-12-20 09:12",
-  "total": 4354,
-  "new_today": 1,
+  "updated_at": "2026-12-21 09:48",
+  "total": 4369,
+  "new_today": 15,
   "items": [
+    {
+      "title": "서울시, '미리내집' 823세대 역대 최대 규모 모집… 마곡·방배 등 87개 단지",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472594",
+      "dept": "청년주거과",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "방공호 품은 한옥부터 복층 한옥까지… '서울우수한옥', 백우재 등 5곳 새로 선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472593",
+      "dept": "한옥건축자산과",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "서울시, 건축안전 유공자 20명 표창… 안전사고 ZERO 서울 추진",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472592",
+      "dept": "지역건축안전센터",
+      "category": "안전",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "서울시 에코마일리지 새 단장…녹색실천 신청부터 적립까지 한곳에서",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472591",
+      "dept": "기후환경정책과",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "서울 여행에 깊이를 더하다…서울역사편찬원, 외국인을 위한 영문 안내서 발간",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472590",
+      "dept": "서울역사편찬원",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "동행센터 업무, 영상으로 쉽고 생생하게 배운다!",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472589",
+      "dept": "서울시복지재단",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "'손목닥터9988'로 걷는 서울… 걷기·건강생활실천율 10년 연속 1위에 역대 최고치 경신",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472588",
+      "dept": "건강관리과",
+      "category": "행정",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "서울의 밤을 바꾸려 밤새운 청년들…야간경제 해법 쏟아냈다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472587",
+      "dept": "경제정책과",
+      "category": "복지",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "시민이 찾은 고지대 계단 ＇서울오르락＇ 3단계 대상지 공모 시작",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472586",
+      "dept": "균형발전정책과",
+      "category": "행정",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "'거지맵' 찾는 청년들…서울시X슬로우캘리 청년 맞춤형 9,900원 '든든 한끼' 선보인다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472584",
+      "dept": "서울브랜드담당관",
+      "category": "복지",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "서울시, 신속통합기획 5년 노하우 담은 '신속통합기획 매뉴얼' 발간",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472583",
+      "dept": "신속통합기획과",
+      "category": "행정",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "저작권부터 계약종료·정산까지…서울시 권익보호지침에서 대응법 확인하세요",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472582",
+      "dept": "노동정책과",
+      "category": "행정",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "용산전자상가AI·ICT신산업거점조성을위한공공기여공영주차장설계자선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472581",
+      "dept": "미래공간담당관",
+      "category": "교통",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "서울AI디지털배움터, 시민과 함께한  2026 AI 교육 성과 공유… 시민의 AI 일상화 앞당겨",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472580",
+      "dept": "서울AI재단",
+      "category": "행정",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "제4차 재정비 분과위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472579",
+      "dept": "도시계획과",
+      "category": "행정",
+      "date": "2026-12-20"
+    },
     {
       "title": "서울시장 사후동정 - 오세훈 시장 19일(토) 제1회 서울 강철체력왕 선발대회 참석",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472519",
