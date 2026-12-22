@@ -1,8 +1,204 @@
 {
-  "updated_at": "2026-12-21 09:48",
-  "total": 4369,
-  "new_today": 15,
+  "updated_at": "2026-12-22 11:55",
+  "total": 4397,
+  "new_today": 28,
   "items": [
+    {
+      "title": "서울시, 올 겨울방학엔 '하루 세 끼' 책임진다…'서울아이 든든한끼 2.0' 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472712",
+      "dept": "아이돌봄담당관",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "서울시, 장애인정책 평가 지자체 분야‘전국 1위’…17개 시·도 중 유일한 ‘우수’",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472711",
+      "dept": "장애인복지과",
+      "category": "복지",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "멈췄던 '청년안심주택' 다시 시동… 서울시, 151세대 신규 승인 '제도개선 통했다'",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472710",
+      "dept": "청년주거과",
+      "category": "주택",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "연령, 성별 불문 우리 동네 체력왕들의 뜨거운 도전…서울시 첫 강철체력왕 탄생",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472709",
+      "dept": "보건의료정책과",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "서울시, 신혼부부 6만4천 가구 4,420억원 보증금 이자 지원… 협약은행에 '토스뱅크' 추가",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472708",
+      "dept": "청년주거과",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "서울 2천 년 역사의 뿌리를 만나다… 한성백제박물관 상설전시실 재개관",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472706",
+      "dept": "한성백제박물관",
+      "category": "문화",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "붉은 양의 해, 서울의 산과 공원에서 새해 첫 해맞이 하세요",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472705",
+      "dept": "공원여가사업과",
+      "category": "문화",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "“올겨울 어디 가지?”… 스마트서울맵, 겨울 특색 장소 한눈에 보는 지도 공개",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472704",
+      "dept": "공간정보과",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "(엠바고10시)(기자설명회) 경로당 600곳 주민 개방부터 천만시민 마음진단까지… 서울시 _연결도시_ 본격 추진",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472703",
+      "dept": "고독대응과",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "5년간 봉사자 20만 9천 명 참여… 서울시자원봉사센터「내곁에 자원봉사」, 동네 돌봄을 바꾸다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472701",
+      "dept": "서울시자원봉사센터",
+      "category": "복지",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "11월 서울 아파트 매매 및 전·월세 실거래 동반 감소...주거이동 위축 우려",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472699",
+      "dept": "부동산정책개발센터",
+      "category": "주택",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "누적 704만 뷰 서울시 웹툰, 이번엔 수달과 삵의 코믹 에피소드 『웰컴 투 갓생 서울』 22일 공개",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472698",
+      "dept": "콘텐츠담당관",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "서울시, 잔류농약 검사 500항목으로 확대..시민 먹거리 안전망 강화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472697",
+      "dept": "보건환경연구원",
+      "category": "안전",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "서울미래인재재단 '청춘Start 장학금’ 14년…대학 신입생 255명에 13억 지원",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472696",
+      "dept": "서울미래인재재단",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "5년간 봉사자 20만 9천 명 참여…서울시자원봉사센터 「내곁에 자원봉사」 동네 돌봄을 바꾸다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472695",
+      "dept": "서울시자원봉사센터",
+      "category": "복지",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "(엠바고10시)제26차 정비사업 통합심의위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472689",
+      "dept": "주거정비과",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "(엠바고10시)제7차 공공주택통합심의위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472688",
+      "dept": "공공주택과",
+      "category": "주택",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "(엠바고14시) 서울시, 생활폐기물 하루 32톤 줄였다…내년엔 기업까지＇폐기물 다이어트＇확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472651",
+      "dept": "기후환경정책과",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "(엠바고15시) 서울시, 'AI 다음 먹거리' 양자기술에 내년 143억 원 투입…산업현장 적용 본격화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472649",
+      "dept": "AI전략산업과",
+      "category": "경제",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "예년보다 포근한 겨울…서울시, 한강 눈썰매장 개장 12월 31일로 연기",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472645",
+      "dept": "미래한강본부",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "더 풍성해진 '한강 크리스마스 마켓' 이브날 개막… 12m 대형 트리·회전목마 선보여",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472610",
+      "dept": "미래한강본부",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "대한민국 관광의 관문 서울, 지역여행의 출발점으로…‘2026 한국관광의 샛별’최우수상",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472608",
+      "dept": "관광정책과",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "< 서울시청‘하늘광장 갤러리’사진전 개최 > 공원에 담긴 도시의 역사와 변화…‘서울의 공원, 그 이후’사진전",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472607",
+      "dept": "총무과",
+      "category": "문화",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "졸업 전부터 쌓는 커리어…일경험 패러다임 바꾼 서울영커리언스, 첫해부터 성과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472606",
+      "dept": "청년정책담당관",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "수도관 감시는 10배 촘촘하게, 이상 판단은 AI로…서울시, '스마트 유량감시시스템' 도입",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472605",
+      "dept": "서울아리수본부",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "서울시, 소방안전지도 건축도면 이중화 구축…현장대응 지원 강화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472600",
+      "dept": "소방재난본부",
+      "category": "안전",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "추운 겨울에도 서울대공원 동물원은 즐겁다!!",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472599",
+      "dept": "서울대공원",
+      "category": "문화",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "(엠바고10시)아이들 손에 닿기 전에…서울시, 위해 어린이제품 판매·유통 근절 나선다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472595",
+      "dept": "공정경제과",
+      "category": "행정",
+      "date": "2026-12-21"
+    },
     {
       "title": "서울시, '미리내집' 823세대 역대 최대 규모 모집… 마곡·방배 등 87개 단지",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472594",
