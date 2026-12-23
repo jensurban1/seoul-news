@@ -1,8 +1,57 @@
 {
-  "updated_at": "2026-12-22 11:55",
-  "total": 4397,
-  "new_today": 28,
+  "updated_at": "2026-12-23 10:50",
+  "total": 4404,
+  "new_today": 7,
   "items": [
+    {
+      "title": "서울시, 성탄절·연말연시 인파 안전관리 총력… 중점관리지역 10곳 집중관리",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472766",
+      "dept": "재난안전예방과",
+      "category": "안전",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "서울시, 전국 최초 ‘자활 맞춤지원 실무 매뉴얼’ 개발",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472765",
+      "dept": "자활지원과",
+      "category": "행정",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "DDP 대한민국브랜드대상 대통령상 수상…서울의 대표 랜드마크로 자리매김",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472764",
+      "dept": "서울디자인재단",
+      "category": "행정",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "서울 청년취업사관학교 취업률 77% 돌파… 기업 200곳과 청년 맞춤형 일자리 연결",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472763",
+      "dept": "청년정책담당관",
+      "category": "복지",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "(엠바고10시)도시계획위원회 제16차 신속통합기획 수권분과위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472761",
+      "dept": "도시계획과",
+      "category": "행정",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "(엠바고10시)도시건축공동위원회 제13차 수권분과위원회 개최결과",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472760",
+      "dept": "도시관리과",
+      "category": "행정",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "(엠바고14시) 서울시·명동상인회 '줍깅' 나선다… 외국인 관광객 방문지 1위 명동 더 깨끗하게",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472707",
+      "dept": "생활환경과",
+      "category": "행정",
+      "date": "2026-12-22"
+    },
     {
       "title": "서울시, 올 겨울방학엔 '하루 세 끼' 책임진다…'서울아이 든든한끼 2.0' 확대",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472712",
