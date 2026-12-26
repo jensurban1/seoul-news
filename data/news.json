@@ -1,8 +1,71 @@
 {
-  "updated_at": "2026-12-25 10:57",
-  "total": 4430,
-  "new_today": 8,
+  "updated_at": "2026-12-26 10:53",
+  "total": 4439,
+  "new_today": 9,
   "items": [
+    {
+      "title": "(보도참고자료) 서울시 한파 일일상황보고(12.25~26. 야간)",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472945",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "오세훈 시장, 송파구 화재 피해 주민 긴급구호·주거 안정에 만전 당부",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472935",
+      "dept": "재난안전정책과",
+      "category": "행정",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장, 성탄절에도 한파 현장점검… 취약계층 보호·시민안전 챙겨",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472934",
+      "dept": "언론담당관",
+      "category": "안전",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "“관광지 쓰레기통, 이젠 지도에서 찾으세요 ” 서울시, 위치정보 공개· 청소인력 보강",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472921",
+      "dept": "생활환경과",
+      "category": "환경",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "잠수교에서 즐긴 축제, 따뜻한 나눔으로 이어졌다…푸드트럭 기부금 역대 최대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472920",
+      "dept": "미래한강본부",
+      "category": "문화",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "서울시, 장애학생 박물관·미술관 관람 지원…올해 5,902명과 ‘특별한 동행’",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472919",
+      "dept": "박물관과",
+      "category": "복지",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "서울시, 「은둔·거부가구 지원 업무 가이드북」제작",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472915",
+      "dept": "",
+      "category": "행정",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "서울시, 강남 일원동·마포 성산동 1,587세대 공급…강남 단독주택지에 26층 아파트 허용",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472914",
+      "dept": "모아주택과",
+      "category": "주택",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "서울시, 성탄절 첫 한파주의보에 24시간 비상근무…취약계층 보호 강화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472912",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2026-12-25"
+    },
     {
       "title": "서울의 밤이 시민의 마음을 사로잡았다… 달라진 '서울시 10대 뉴스'",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472908",
