@@ -1,8 +1,29 @@
 {
-  "updated_at": "2026-12-26 10:53",
-  "total": 4439,
-  "new_today": 9,
+  "updated_at": "2026-12-27 10:04",
+  "total": 4442,
+  "new_today": 3,
   "items": [
+    {
+      "title": "서울시, 27일(일)~28일(월) 2~7㎝ 눈 예보에 제설 비상근무 1단계… 상황실 가동",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472951",
+      "dept": "도로관리과",
+      "category": "행정",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "(보도참고자료) 서울시 한파 일일상황보고(12.26~27. 야간)",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472950",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "(보도참고자료) 서울시 한파 일일상황보고(12.26. 주간)",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472949",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2026-12-26"
+    },
     {
       "title": "(보도참고자료) 서울시 한파 일일상황보고(12.25~26. 야간)",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472945",
