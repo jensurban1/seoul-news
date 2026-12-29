@@ -1,8 +1,120 @@
 {
-  "updated_at": "2026-12-28 10:45",
-  "total": 4449,
-  "new_today": 7,
+  "updated_at": "2026-12-29 13:02",
+  "total": 4465,
+  "new_today": 16,
   "items": [
+    {
+      "title": "혼인지원금 100만원부터 40·50대 낀세대 연금까지… 2027년 달라지는 서울생활",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473024",
+      "dept": "기획담당관",
+      "category": "행정",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "서울시민 주거면적 넓어지고 주택만족도 5년 내 최고…청년·신혼부부 개선 뚜렷",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473023",
+      "dept": "부동산정책개발센터",
+      "category": "주택",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "서울시, AI·디지털트윈 시대 이끌 공간정보 청년인재 키운다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473020",
+      "dept": "공간정보과",
+      "category": "복지",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "서울시, 57년 된 가산동 노후공장 '마리오 게임뮤지엄'으로 재탄생",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473018",
+      "dept": "도시계획과",
+      "category": "행정",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "(엠바고10시)서울시, '한양의 수도성곽' 세계유산 등재… 주민 권익 보호가 전제돼야",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473017",
+      "dept": "문화유산과",
+      "category": "행정",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "서울시 중장년취업사관학교 출범 첫해 3만 3천 명 참여…일자리 연계 두 배로",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473015",
+      "dept": "서울시50플러스재단",
+      "category": "경제",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "서울시, 폐 치안센터 자리에‘별장길 골목정원’주민 쉼터 조성",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473014",
+      "dept": "미래공간담당관",
+      "category": "안전",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "행정서비스 장애 발생하면 영향 범위 한눈에… 서울시, 신속 대응체계 가동",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473013",
+      "dept": "정보시스템과",
+      "category": "복지",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장, 28일(월) 2026년 서울시 체육인의 밤 참석",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473027",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "서울시, 서부선 재공고에도 민간 참여없어…재정으로 전환해 추진",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473021",
+      "dept": "교통정책과",
+      "category": "행정",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장 28일(월) 용감한 의인 표창 수여자 오찬",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472990",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "(엠바고10시30분)서울시, 주택공급 가로막는 재초환 전면 재검토 촉구… 전국 재건축조합과 긴급 간담회",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472989",
+      "dept": "공동주택과",
+      "category": "주택",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "시민 일상안전 필수 앱 '서울안심이', 정부평가 '최우수 공공앱' 선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472932",
+      "dept": "양성평등담당관",
+      "category": "안전",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "광화문·명동 전광판 16곳이 하나로… 서울 도심에서 맞이하는 2027년",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472931",
+      "dept": "도시경관담당관",
+      "category": "행정",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "움직임 없자 방문해 119 신고…서울시, 스마트돌봄 9개 구 실증",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472930",
+      "dept": "통합돌봄과",
+      "category": "복지",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "우리동네 아파트부터 오피스텔까지 공급·가격 한눈에… 서울시, 주택정보 7종 확대",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/472929",
+      "dept": "부동산정책개발센터",
+      "category": "주택",
+      "date": "2026-12-28"
+    },
     {
       "title": "서울시, '김포공항 고도제한' 항공안전·지역발전 조화 방안 찾는다",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/472928",
