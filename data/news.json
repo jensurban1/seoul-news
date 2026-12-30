@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-29 13:02",
-  "total": 4465,
-  "new_today": 16,
+  "updated_at": "2026-12-30 11:18",
+  "total": 4475,
+  "new_today": 10,
   "items": [
+    {
+      "title": "서울시 소방재난본부, 소방준감·소방정 인사발령",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473099",
+      "dept": "소방재난본부",
+      "category": "안전",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "공공기관 153곳 옮겨도 수도권 집중 못 막았다… 서울연구원 174곳 추가 이전 실효성 따져야",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473079",
+      "dept": "서울연구원",
+      "category": "환경",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울시, ''AI가 흉내 낼 수 없는 비인지역량 평가한다''… 공정채용을 위한 '14대 혁신대책' 마련",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473078",
+      "dept": "인사과",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울형 타임스퀘어에 뜬 '해치×쥬만지 오픈월드', 새해 첫 '서울의 밤' 밝힌다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473077",
+      "dept": "서울브랜드담당관",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "일상에 즐거움이 톡톡! 「서울플래너 2027」, 감성 굿즈로 재탄생",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473076",
+      "dept": "총무과",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울시, 민간 도심복합개발사업 운영기준 마련… 주거중심형 세부기준 담아",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473075",
+      "dept": "공공주택과",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울시 '외로움안녕120' 상담 10만 건 돌파… 응답자 94.4% 외로움 줄었다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473074",
+      "dept": "서울시복지재단",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울시·천주교 서울대교구, '2027 서울 세계청년대회' 특별전 개최 협력",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473073",
+      "dept": "서울공예박물관",
+      "category": "복지",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울역사박물관, 대표 유물 웹서비스 ‘서울역사컬렉션’ 오픈",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473072",
+      "dept": "서울역사박물관",
+      "category": "문화",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장, 29일(화) 명동관광특구 현장 방문 및 관광정책 간담회 참석",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473084",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-29"
+    },
     {
       "title": "혼인지원금 100만원부터 40·50대 낀세대 연금까지… 2027년 달라지는 서울생활",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/473024",
