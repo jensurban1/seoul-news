@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-30 11:18",
-  "total": 4475,
-  "new_today": 10,
+  "updated_at": "2026-12-31 11:00",
+  "total": 4487,
+  "new_today": 12,
   "items": [
+    {
+      "title": "서울시, 서울경제진흥원 신임 대표이사에 이수연 前 서울시 경제실장 임명",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473174",
+      "dept": "경제정책과",
+      "category": "경제",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울시, 31일(목) 1~5㎝ 눈 예보…제설 총력으로 시민 불편 최소화",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473165",
+      "dept": "도로관리과",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "(엠바고10시)오세훈 시장, 세계 5위 서울의 성장 결실을 시민에게… '새로운 전성기' 열겠다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473159",
+      "dept": "기획담당관",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울시장 동정 - 오세훈 시장, 31일(목) 2026년 제야의 종 타종행사 참석",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473143",
+      "dept": "언론담당관",
+      "category": "문화",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "(엠바고09시)주택공급 중단의 시행착오 반복 않겠다… 서울시, '주택공급 20년 백서' 청와대·국토부에 전달",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473135",
+      "dept": "주거정비과",
+      "category": "주택",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울 외국인 카드 소비 11조 원 돌파… 관광객 증가율의 2.3배, 곳곳서 '빵지순례'",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473133",
+      "dept": "관광정책과",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울시, 노후주택 집수리 최대 1,200만 원 보조…「온(穩)동네」 겨울호서 한눈에",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473132",
+      "dept": "모아주택과",
+      "category": "주택",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "''삶의 질 높이고 행복의 양 늘려요'' 서울시, 신년맞이 서울꿈새김판 새 단장",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473131",
+      "dept": "홍보담당관",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장 30일(수) 서울아레나 개관 대비 창동차량기지 방문",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473130",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "(엠바고14시30분) 서울시, 국내 첫 영구임대 하계5단지 전국 최초 재정비 착공… '살고 싶은 임대주택' 시대 연다",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473123",
+      "dept": "공공주택과",
+      "category": "주택",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "(엠바고11시30분) 평생 갈고닦은 기술, 이제는 다음 세대로…서울시, '서울 명장' 5인 선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473121",
+      "dept": "뷰티패션산업과",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "서울시, 2026년 시정 결산… '서울의 7개 결정적 순간' 발표",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473113",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-30"
+    },
     {
       "title": "서울시 소방재난본부, 소방준감·소방정 인사발령",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/473099",
