@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-31 11:00",
-  "total": 4487,
-  "new_today": 12,
+  "updated_at": "2027-01-01 11:16",
+  "total": 4497,
+  "new_today": 10,
   "items": [
+    {
+      "title": "(보도참고자료) 서울시 한파 일일상황보고(12.31.~01.01. 야간)",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473265",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장, 1일(금) 정미년(丁未年) 새해 맞아 국립서울현충원 참배",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473263",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장 31일(목) 2026 서울콘-크리에이티브포스 어워즈 참석",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473258",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울시 전월세 안정, 끊임없는 공급이 답… 4대 대책 가동, 정부정책 전환 촉구",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473253",
+      "dept": "주택정책과",
+      "category": "주택",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "새해 첫날 영하 14도 …서울시, 신년 한파에 안전관리·취약계층 보호 총력",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473202",
+      "dept": "재난안전예방과",
+      "category": "안전",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "쌀 60톤, 어려운 이웃의 식탁으로…서울시·동안복지재단 12년 동행",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473183",
+      "dept": "고독대응과",
+      "category": "복지",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울윈터페스티벌 누적 관람객 1천만 명 돌파…서울의 겨울 축제는 새해에도 계속!",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473140",
+      "dept": "문화정책과",
+      "category": "문화",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "사라질 공적 항공마일리지의 변신… 서울시, 7,900만 원 상당 생필품 나눔",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473139",
+      "dept": "서울시자원봉사센터",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "서울색, 홋카이도의 설원을 담다…서울시 홋카이도 디자인 동행",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473138",
+      "dept": "디자인정책담당관",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "도심 속 한강에서 만나는 겨울 철새… 서울시, 관찰 명소 4곳 소개",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473137",
+      "dept": "미래한강본부",
+      "category": "행정",
+      "date": "2026-12-31"
+    },
     {
       "title": "서울시, 서울경제진흥원 신임 대표이사에 이수연 前 서울시 경제실장 임명",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/473174",
