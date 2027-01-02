@@ -1,8 +1,43 @@
 {
-  "updated_at": "2027-01-01 11:16",
-  "total": 4497,
-  "new_today": 10,
+  "updated_at": "2027-01-02 11:17",
+  "total": 4502,
+  "new_today": 5,
   "items": [
+    {
+      "title": "(보도참고자료) 서울시 한파 일일상황보고(01.01.~01.02. 야간)",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473278",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "(보도참고자료) 서울시 한파 일일상황보고(01.01. 주간)",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473275",
+      "dept": "재난안전예방과",
+      "category": "행정",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "서울시장 사후동정 - 오세훈 시장. 1일(금) - 동행식당 사장님 및 쪽방주민 새해 동행밥상 참석",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473273",
+      "dept": "언론담당관",
+      "category": "행정",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "서울시 모아센터, 우리 동네 화재 안전 살핀다…소화기 비치·근무자 교육",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473250",
+      "dept": "모아주택과",
+      "category": "안전",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "에스컬레이터 넘어지는 어르신 온몸으로 받으며 연쇄사고 막아…2026 지하철 의인 15명 선정",
+      "link": "https://www.seoul.go.kr/news/news_report.do#view/473249",
+      "dept": "서울교통공사",
+      "category": "교통",
+      "date": "2027-01-01"
+    },
     {
       "title": "(보도참고자료) 서울시 한파 일일상황보고(12.31.~01.01. 야간)",
       "link": "https://www.seoul.go.kr/news/news_report.do#view/473265",
